@@ -22,6 +22,9 @@ local keywords = {
 		"return",
 		"function",
 		"export",
+		-- 0.711 https://github.com/luau-lang/rfcs/pull/166
+		"const",
+ 
 	},
 	rbx = {
 		"game",
